@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowUpRight, House, Sparkles, Mail } from "lucide-react";
 import "./App.css";
 import "./Updates.css";
-import "./Hero.css";
+import "./hero.css";
 import Statistics from "./Statistics.jsx";
 import GamesGrown from "./GamesGrown.jsx";
 import { DISCORD_URL } from "./siteLinks.js";
